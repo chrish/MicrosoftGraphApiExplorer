@@ -2,8 +2,8 @@
 
 Generated from https://graph.microsoft.com/v1.0/$metadata
 
-Generated at: 2026-11-09T12:41:38.640Z
-Total annotation targets: 290
+Generated at: 2026-11-16T12:33:28.690Z
+Total annotation targets: 292
 
 ## Namespace Target Tree
 
@@ -207,6 +207,11 @@ Total annotation targets: 290
     - HostSecurityState
     - IdentifierUriRestriction
       - isStateSetByMicrosoft
+    - IdentityGovernance
+      - LifecyclePolicy
+        - policySource
+      - LifecyclePolicyPriorityConfiguration
+        - subjectType
     - IdentityProvider
     - InvestigationSecurityState
     - LogonType
@@ -555,6 +560,8 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.GraphService/identityProviders |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.hostSecurityState |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.identifierUriRestriction/isStateSetByMicrosoft |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.identityGovernance.lifecyclePolicy/policySource |  |  | Org.OData.Core.V1.Immutable |
+| microsoft.graph.identityGovernance.lifecyclePolicyPriorityConfiguration/subjectType |  |  | Org.OData.Core.V1.Immutable |
 | microsoft.graph.identityProvider |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.investigationSecurityState |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.logonType |  |  | Org.OData.Core.V1.Revisions |
@@ -607,5 +614,3 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.managedDevice/remoteAssistanceSessionErrorDetails |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.managedDevice/remoteAssistanceSessionUrl |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.managedDevice/requireUserEnrollmentApproval |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.managedDevice/serialNumber |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.managedDevice/subscriberCarrier |  |  | Org.OData.Core.V1.Computed |

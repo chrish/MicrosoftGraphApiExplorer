@@ -485,6 +485,54 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.agentIdentity/clientIdMetadataDocumentUrl",
+    "typePath": "microsoft.graph.agentIdentity",
+    "member": "clientIdMetadataDocumentUrl",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AgentIdentity"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.agentIdentity/hasClientIdMetadataDocument",
+    "typePath": "microsoft.graph.agentIdentity",
+    "member": "hasClientIdMetadataDocument",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AgentIdentity"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.agentIdentity/instanceMode",
+    "typePath": "microsoft.graph.agentIdentity",
+    "member": "instanceMode",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AgentIdentity"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.agentIdentity/managerApplications",
     "typePath": "microsoft.graph.agentIdentity",
     "member": "managerApplications",
@@ -949,6 +997,38 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.androidDeviceOwnerPkcsCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.androidDeviceOwnerPkcsCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AndroidDeviceOwnerPkcsCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.androidDeviceOwnerScepCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.androidDeviceOwnerScepCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AndroidDeviceOwnerScepCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.androidForWorkApp/appIdentifier",
     "typePath": "microsoft.graph.androidForWorkApp",
     "member": "appIdentifier",
@@ -972,6 +1052,54 @@
       "Microsoft",
       "Graph",
       "AndroidForWorkApp"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.androidForWorkPkcsCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.androidForWorkPkcsCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AndroidForWorkPkcsCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.androidForWorkScepCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.androidForWorkScepCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AndroidForWorkScepCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.androidManagedStoreAccountEnterpriseSettings/googleEnterpriseId",
+    "typePath": "microsoft.graph.androidManagedStoreAccountEnterpriseSettings",
+    "member": "googleEnterpriseId",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AndroidManagedStoreAccountEnterpriseSettings"
     ],
     "terms": [
       "Org.OData.Core.V1.Computed"
@@ -1157,6 +1285,70 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.androidWorkProfilePkcsCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.androidWorkProfilePkcsCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AndroidWorkProfilePkcsCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.androidWorkProfileScepCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.androidWorkProfileScepCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AndroidWorkProfileScepCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.aospDeviceOwnerPkcsCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.aospDeviceOwnerPkcsCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AospDeviceOwnerPkcsCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.aospDeviceOwnerScepCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.aospDeviceOwnerScepCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AospDeviceOwnerScepCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.applePushNotificationCertificate/certificateSerialNumber",
     "typePath": "microsoft.graph.applePushNotificationCertificate",
     "member": "certificateSerialNumber",
@@ -1176,6 +1368,22 @@
     "target": "microsoft.graph.application/createdByAppId",
     "typePath": "microsoft.graph.application",
     "member": "createdByAppId",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Application"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.application/isSingleInstance",
+    "typePath": "microsoft.graph.application",
+    "member": "isSingleInstance",
     "segments": [
       "Microsoft",
       "Graph",
@@ -1423,6 +1631,38 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.assignmentFilterSupportedProperty/dataSourceEntity",
+    "typePath": "microsoft.graph.assignmentFilterSupportedProperty",
+    "member": "dataSourceEntity",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AssignmentFilterSupportedProperty"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.assignmentFilterSupportedProperty/dataSourceProperty",
+    "typePath": "microsoft.graph.assignmentFilterSupportedProperty",
+    "member": "dataSourceProperty",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AssignmentFilterSupportedProperty"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
     ],
     "description": "",
     "longDescription": ""
@@ -2248,6 +2488,118 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.cloudPcManagedLicenseExtendAccess/operationStatus",
+    "typePath": "microsoft.graph.cloudPcManagedLicenseExtendAccess",
+    "member": "operationStatus",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CloudPcManagedLicenseExtendAccess"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.cloudPcManagedLicenseExtendAccess/results",
+    "typePath": "microsoft.graph.cloudPcManagedLicenseExtendAccess",
+    "member": "results",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CloudPcManagedLicenseExtendAccess"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.cloudPcManagedLicenseOperation/createdDateTime",
+    "typePath": "microsoft.graph.cloudPcManagedLicenseOperation",
+    "member": "createdDateTime",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CloudPcManagedLicenseOperation"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.cloudPcManagedLicenseOperation/operationRequestId",
+    "typePath": "microsoft.graph.cloudPcManagedLicenseOperation",
+    "member": "operationRequestId",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CloudPcManagedLicenseOperation"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.cloudPcManagedLicenseOperationResult/entraUserId",
+    "typePath": "microsoft.graph.cloudPcManagedLicenseOperationResult",
+    "member": "entraUserId",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CloudPcManagedLicenseOperationResult"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.cloudPcManagedLicenseOperationResult/failureCode",
+    "typePath": "microsoft.graph.cloudPcManagedLicenseOperationResult",
+    "member": "failureCode",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CloudPcManagedLicenseOperationResult"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.cloudPcManagedLicenseOperationResult/operationResultStatus",
+    "typePath": "microsoft.graph.cloudPcManagedLicenseOperationResult",
+    "member": "operationResultStatus",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CloudPcManagedLicenseOperationResult"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
     ],
     "description": "",
     "longDescription": ""
@@ -3954,6 +4306,22 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.deviceEnrollmentPlatformRestriction/isServerEnrollmentBlocked",
+    "typePath": "microsoft.graph.deviceEnrollmentPlatformRestriction",
+    "member": "isServerEnrollmentBlocked",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "DeviceEnrollmentPlatformRestriction"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.ComputedDefaultValue"
     ],
     "description": "",
     "longDescription": ""
@@ -8694,6 +9062,38 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.iosPkcsCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.iosPkcsCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "IosPkcsCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.iosScepCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.iosScepCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "IosScepCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.ipCategory",
     "typePath": "microsoft.graph.ipCategory",
     "member": "",
@@ -8784,6 +9184,38 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.macOSPkcsCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.macOSPkcsCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "MacOSPkcsCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.macOSScepCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.macOSScepCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "MacOSScepCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
     ],
     "description": "",
     "longDescription": ""
@@ -11507,6 +11939,23 @@
       "Graph",
       "Networkaccess",
       "TlsDetails"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.networkaccess.webFilteringMatchingConditions",
+    "typePath": "microsoft.graph.networkaccess.webFilteringMatchingConditions",
+    "member": "",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Networkaccess",
+      "WebFilteringMatchingConditions"
     ],
     "terms": [
       "Org.OData.Core.V1.Revisions"
@@ -14969,6 +15418,142 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.huntingSavedFunction/createdBy",
+    "typePath": "microsoft.graph.security.huntingSavedFunction",
+    "member": "createdBy",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "HuntingSavedFunction"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.huntingSavedFunction/functionType",
+    "typePath": "microsoft.graph.security.huntingSavedFunction",
+    "member": "functionType",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "HuntingSavedFunction"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.huntingSavedFunction/isReadOnly",
+    "typePath": "microsoft.graph.security.huntingSavedFunction",
+    "member": "isReadOnly",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "HuntingSavedFunction"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.huntingSavedFunction/isShared",
+    "typePath": "microsoft.graph.security.huntingSavedFunction",
+    "member": "isShared",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "HuntingSavedFunction"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.huntingSavedFunction/lastModifiedBy",
+    "typePath": "microsoft.graph.security.huntingSavedFunction",
+    "member": "lastModifiedBy",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "HuntingSavedFunction"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.huntingSavedFunction/lastModifiedDateTime",
+    "typePath": "microsoft.graph.security.huntingSavedFunction",
+    "member": "lastModifiedDateTime",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "HuntingSavedFunction"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.huntingSavedFunction/outputColumns",
+    "typePath": "microsoft.graph.security.huntingSavedFunction",
+    "member": "outputColumns",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "HuntingSavedFunction"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.huntingSavedFunction/resourceId",
+    "typePath": "microsoft.graph.security.huntingSavedFunction",
+    "member": "resourceId",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "HuntingSavedFunction"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.security.huntingSchemaBuiltInFunction/huntingFunctionId",
     "typePath": "microsoft.graph.security.huntingSchemaBuiltInFunction",
     "member": "huntingFunctionId",
@@ -17128,6 +17713,22 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.windows10PkcsCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.windows10PkcsCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Windows10PkcsCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.windows81GeneralConfiguration/applyOnlyToWindows81",
     "typePath": "microsoft.graph.windows81GeneralConfiguration",
     "member": "applyOnlyToWindows81",
@@ -17138,6 +17739,22 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.windows81SCEPCertificateProfile/keyAlgorithm",
+    "typePath": "microsoft.graph.windows81SCEPCertificateProfile",
+    "member": "keyAlgorithm",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Windows81SCEPCertificateProfile"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
     ],
     "description": "",
     "longDescription": ""

@@ -2356,6 +2356,40 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.identityGovernance.lifecyclePolicy/policySource",
+    "typePath": "microsoft.graph.identityGovernance.lifecyclePolicy",
+    "member": "policySource",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "IdentityGovernance",
+      "LifecyclePolicy"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.identityGovernance.lifecyclePolicyPriorityConfiguration/subjectType",
+    "typePath": "microsoft.graph.identityGovernance.lifecyclePolicyPriorityConfiguration",
+    "member": "subjectType",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "IdentityGovernance",
+      "LifecyclePolicyPriorityConfiguration"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.identityProvider",
     "typePath": "microsoft.graph.identityProvider",
     "member": "",

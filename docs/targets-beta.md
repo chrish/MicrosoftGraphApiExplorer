@@ -2,8 +2,8 @@
 
 Generated from https://graph.microsoft.com/beta/$metadata
 
-Generated at: 2026-11-09T12:41:38.427Z
-Total annotation targets: 1084
+Generated at: 2026-11-16T12:33:28.533Z
+Total annotation targets: 1122
 
 ## Namespace Target Tree
 
@@ -47,6 +47,9 @@ Total annotation targets: 1084
       - createdDateTime
     - AgentIdentity
       - agentIdentityBlueprintId
+      - clientIdMetadataDocumentUrl
+      - hasClientIdMetadataDocument
+      - instanceMode
       - managerApplications
     - AgentIdentityBlueprintPrincipal
       - managerApplications
@@ -83,9 +86,19 @@ Total annotation targets: 1084
     - AlertTrigger
     - AndroidDeviceComplianceLocalActionLockDeviceWithPasscode
       - passcode
+    - AndroidDeviceOwnerPkcsCertificateProfile
+      - keyAlgorithm
+    - AndroidDeviceOwnerScepCertificateProfile
+      - keyAlgorithm
     - AndroidForWorkApp
       - appIdentifier
       - packageId
+    - AndroidForWorkPkcsCertificateProfile
+      - keyAlgorithm
+    - AndroidForWorkScepCertificateProfile
+      - keyAlgorithm
+    - AndroidManagedStoreAccountEnterpriseSettings
+      - googleEnterpriseId
     - AndroidManagedStoreApp
       - appStoreUrl
       - appTracks
@@ -101,10 +114,19 @@ Total annotation targets: 1084
       - trackId
     - AndroidStoreApp
       - packageId
+    - AndroidWorkProfilePkcsCertificateProfile
+      - keyAlgorithm
+    - AndroidWorkProfileScepCertificateProfile
+      - keyAlgorithm
+    - AospDeviceOwnerPkcsCertificateProfile
+      - keyAlgorithm
+    - AospDeviceOwnerScepCertificateProfile
+      - keyAlgorithm
     - ApplePushNotificationCertificate
       - certificateSerialNumber
     - Application
       - createdByAppId
+      - isSingleInstance
     - ApplicationPermissionsRequired
     - ApprovalItem
       - allowCancel
@@ -125,6 +147,8 @@ Total annotation targets: 1084
     - ArtifactQuery
       - queryExpression
     - AssignmentFilterSupportedProperty
+      - dataSourceEntity
+      - dataSourceProperty
       - evaluationSource
     - AttendanceRecord
       - registrantId
@@ -205,6 +229,16 @@ Total annotation targets: 1084
       - sku
       - skuDisplayName
     - CloudPcLaunchInfo
+    - CloudPcManagedLicenseExtendAccess
+      - operationStatus
+      - results
+    - CloudPcManagedLicenseOperation
+      - createdDateTime
+      - operationRequestId
+    - CloudPcManagedLicenseOperationResult
+      - entraUserId
+      - failureCode
+      - operationResultStatus
     - CloudPcNotificationSetting
     - CloudPcOnPremisesConnection
       - adDomainPassword
@@ -356,6 +390,8 @@ Total annotation targets: 1084
     - DeviceCustomAttributeShellScript
       - createdDateTime
       - lastModifiedDateTime
+    - DeviceEnrollmentPlatformRestriction
+      - isServerEnrollmentBlocked
     - DeviceHealth
     - DeviceHealthScript
       - createdDateTime
@@ -837,12 +873,20 @@ Total annotation targets: 1084
       - status
       - statusDetail
       - tags
+    - IosPkcsCertificateProfile
+      - keyAlgorithm
+    - IosScepCertificateProfile
+      - keyAlgorithm
     - IpCategory
     - IpReferenceData
     - IpSecurityProfile
     - LiveCaptionOptions
     - LogonType
     - LogonUser
+    - MacOSPkcsCertificateProfile
+      - keyAlgorithm
+    - MacOSScepCertificateProfile
+      - keyAlgorithm
     - MailboxExclusionUnit
       - displayName
       - email
@@ -1044,6 +1088,7 @@ Total annotation targets: 1084
       - ThreatIntelligenceFqdnDestination
       - ThreatIntelligenceMatchingConditions
       - TlsDetails
+      - WebFilteringMatchingConditions
     - NetworkConnection
     - NetworkInterface
     - Note
@@ -1369,6 +1414,15 @@ Total annotation targets: 1084
           - Security
             - EdiscoveryExportOperation)
       - HardDeleteResponseAction
+      - HuntingSavedFunction
+        - createdBy
+        - functionType
+        - isReadOnly
+        - isShared
+        - lastModifiedBy
+        - lastModifiedDateTime
+        - outputColumns
+        - resourceId
       - HuntingSchemaBuiltInFunction
         - huntingFunctionId
       - HuntingSchemaSavedFunction
@@ -1578,8 +1632,12 @@ Total annotation targets: 1084
       - branchId
       - locales
       - packageAutoUpdateCapable
+    - Windows10PkcsCertificateProfile
+      - keyAlgorithm
     - Windows81GeneralConfiguration
       - applyOnlyToWindows81
+    - Windows81SCEPCertificateProfile
+      - keyAlgorithm
     - Windows81VpnConfiguration
       - applyOnlyToWindows81
     - WindowsPhone81GeneralConfiguration
@@ -1668,6 +1726,9 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.agentCollection/createdBy |  |  | Org.OData.Core.V1.Immutable |
 | microsoft.graph.agentCollection/createdDateTime |  |  | Org.OData.Core.V1.Immutable |
 | microsoft.graph.agentIdentity/agentIdentityBlueprintId |  |  | Org.OData.Core.V1.Immutable |
+| microsoft.graph.agentIdentity/clientIdMetadataDocumentUrl |  |  | Org.OData.Core.V1.Immutable |
+| microsoft.graph.agentIdentity/hasClientIdMetadataDocument |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.agentIdentity/instanceMode |  |  | Org.OData.Core.V1.Immutable |
 | microsoft.graph.agentIdentity/managerApplications |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.agentIdentityBlueprintPrincipal/managerApplications |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.agentInfo/applicationId |  |  | Org.OData.Core.V1.Computed |
@@ -1697,8 +1758,13 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.alertStatus |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.alertTrigger |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.androidDeviceComplianceLocalActionLockDeviceWithPasscode/passcode |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.androidDeviceOwnerPkcsCertificateProfile/keyAlgorithm |  |  | Org.OData.Core.V1.Immutable |
+| microsoft.graph.androidDeviceOwnerScepCertificateProfile/keyAlgorithm |  |  | Org.OData.Core.V1.Immutable |
 | microsoft.graph.androidForWorkApp/appIdentifier |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.androidForWorkApp/packageId |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.androidForWorkPkcsCertificateProfile/keyAlgorithm |  |  | Org.OData.Core.V1.Immutable |
+| microsoft.graph.androidForWorkScepCertificateProfile/keyAlgorithm |  |  | Org.OData.Core.V1.Immutable |
+| microsoft.graph.androidManagedStoreAccountEnterpriseSettings/googleEnterpriseId |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.androidManagedStoreApp/appStoreUrl |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.androidManagedStoreApp/appTracks |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.androidManagedStoreApp/isPrivate |  |  | Org.OData.Core.V1.Computed |
@@ -1710,8 +1776,13 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.androidManagedStoreAppTrack/trackAlias |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.androidManagedStoreAppTrack/trackId |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.androidStoreApp/packageId |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.androidWorkProfilePkcsCertificateProfile/keyAlgorithm |  |  | Org.OData.Core.V1.Immutable |
+| microsoft.graph.androidWorkProfileScepCertificateProfile/keyAlgorithm |  |  | Org.OData.Core.V1.Immutable |
+| microsoft.graph.aospDeviceOwnerPkcsCertificateProfile/keyAlgorithm |  |  | Org.OData.Core.V1.Immutable |
+| microsoft.graph.aospDeviceOwnerScepCertificateProfile/keyAlgorithm |  |  | Org.OData.Core.V1.Immutable |
 | microsoft.graph.applePushNotificationCertificate/certificateSerialNumber |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.application/createdByAppId |  |  | Org.OData.Core.V1.Immutable |
+| microsoft.graph.application/isSingleInstance |  |  | Org.OData.Core.V1.Immutable |
 | microsoft.graph.applicationPermissionsRequired |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.approvalItem/allowCancel |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.approvalItem/completedDateTime |  |  | Org.OData.Core.V1.Computed |
@@ -1727,6 +1798,8 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.approvalItemResponse/createdDateTime |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.approvalItemResponse/owners |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.artifactQuery/queryExpression |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.assignmentFilterSupportedProperty/dataSourceEntity |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.assignmentFilterSupportedProperty/dataSourceProperty |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.assignmentFilterSupportedProperty/evaluationSource |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.attendanceRecord/registrantId |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.attributeInfo |  |  | Org.OData.Core.V1.Revisions |
@@ -1778,6 +1851,13 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.cloudPcGalleryImage/sku |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcGalleryImage/skuDisplayName |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcLaunchInfo |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.cloudPcManagedLicenseExtendAccess/operationStatus |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.cloudPcManagedLicenseExtendAccess/results |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.cloudPcManagedLicenseOperation/createdDateTime |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.cloudPcManagedLicenseOperation/operationRequestId |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.cloudPcManagedLicenseOperationResult/entraUserId |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.cloudPcManagedLicenseOperationResult/failureCode |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.cloudPcManagedLicenseOperationResult/operationResultStatus |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.cloudPcNotificationSetting |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcOnPremisesConnection/adDomainPassword |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcOnPremisesConnection/adDomainUsername |  |  | Org.OData.Core.V1.Revisions |
@@ -1816,25 +1896,3 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.configuration/authorizedApps |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.connectionDirection |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.connectionOperation |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.connectionStatus |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.contentLink/capabilities |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.contentLink/createdBy |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.controlConfiguration |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.copilotPackageDetail/requestMetadata |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.copilotPackageRequestInfo/additionalMetadata |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.copilotPackageRequestInfo/assignees |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.copilotPackageRequestInfo/identifier |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.copilotPackageRequestInfo/requestedBy |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.copilotPackageRequestInfo/requestedDateTime |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.copilotPackageRequestMetadata/requests |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.copilotPackageRequestPrincipal/principalType |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.copilotPackageRequestPrincipal/userPrincipalName |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.copilotSearchDataSourcesConfiguration |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.copilotSearchHit |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.copilotSearchResourceMetadataDictionary |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.copilotSearchResourceType |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.copilotSearchResponse |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.correlatedIdentity |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.correlatedObjectLinkMapping |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.correlatedObjectLinkSource |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.correlatedObjectLinkTarget |  |  | Org.OData.Core.V1.Revisions |
