@@ -2,8 +2,8 @@
 
 Generated from https://graph.microsoft.com/beta/$metadata
 
-Generated at: 2026-11-16T12:33:28.533Z
-Total annotation targets: 1122
+Generated at: 2026-11-23T14:15:34.177Z
+Total annotation targets: 1119
 
 ## Namespace Target Tree
 
@@ -543,11 +543,18 @@ Total annotation targets: 1122
         - Graph
           - EntraRecoveryServices
             - RecoveryJob)
+      - PremiumPlanConfiguration
+        - enabledDateTime
+        - status
       - Recovery
       - RecoveryAction
       - RecoveryChangeObjectBase
+      - RecoveryConfiguration
+        - lastModifiedDateTime
+        - premiumPlan
       - RecoveryJob
       - RecoveryJobBase
+        - servicePlan
       - RecoveryJobEntityNameAndIdsFilter
       - RecoveryJobEntityNamesFilter
       - RecoveryJobFilteringCriteriaBase
@@ -555,6 +562,7 @@ Total annotation targets: 1122
       - RecoveryStatus
       - ResourceTypeName
       - Snapshot
+        - servicePlan
     - EvaluateApplication(Collection(microsoft
       - Graph
         - InformationProtectionLabel), microsoft
@@ -850,17 +858,6 @@ Total annotation targets: 1122
       - displayName
       - kind
       - value
-    - InvestigationMessage
-      - agentTurnId
-      - author
-      - content
-      - createdDateTime
-      - kind
-      - role
-      - sequenceId
-    - InvestigationMessageAuthor
-      - key
-      - role
     - InvestigationOutput
       - content
       - kind

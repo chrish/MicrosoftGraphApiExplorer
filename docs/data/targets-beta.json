@@ -6049,6 +6049,40 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.entraRecoveryServices.premiumPlanConfiguration/enabledDateTime",
+    "typePath": "microsoft.graph.entraRecoveryServices.premiumPlanConfiguration",
+    "member": "enabledDateTime",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "EntraRecoveryServices",
+      "PremiumPlanConfiguration"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.entraRecoveryServices.premiumPlanConfiguration/status",
+    "typePath": "microsoft.graph.entraRecoveryServices.premiumPlanConfiguration",
+    "member": "status",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "EntraRecoveryServices",
+      "PremiumPlanConfiguration"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.entraRecoveryServices.recovery",
     "typePath": "microsoft.graph.entraRecoveryServices.recovery",
     "member": "",
@@ -6100,6 +6134,40 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.entraRecoveryServices.recoveryConfiguration/lastModifiedDateTime",
+    "typePath": "microsoft.graph.entraRecoveryServices.recoveryConfiguration",
+    "member": "lastModifiedDateTime",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "EntraRecoveryServices",
+      "RecoveryConfiguration"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.entraRecoveryServices.recoveryConfiguration/premiumPlan",
+    "typePath": "microsoft.graph.entraRecoveryServices.recoveryConfiguration",
+    "member": "premiumPlan",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "EntraRecoveryServices",
+      "RecoveryConfiguration"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.entraRecoveryServices.recoveryJob",
     "typePath": "microsoft.graph.entraRecoveryServices.recoveryJob",
     "member": "",
@@ -6128,6 +6196,23 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.entraRecoveryServices.recoveryJobBase/servicePlan",
+    "typePath": "microsoft.graph.entraRecoveryServices.recoveryJobBase",
+    "member": "servicePlan",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "EntraRecoveryServices",
+      "RecoveryJobBase"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
     ],
     "description": "",
     "longDescription": ""
@@ -6247,6 +6332,23 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.entraRecoveryServices.snapshot/servicePlan",
+    "typePath": "microsoft.graph.entraRecoveryServices.snapshot",
+    "member": "servicePlan",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "EntraRecoveryServices",
+      "Snapshot"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
     ],
     "description": "",
     "longDescription": ""
@@ -8752,150 +8854,6 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Immutable"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.investigationMessage/agentTurnId",
-    "typePath": "microsoft.graph.investigationMessage",
-    "member": "agentTurnId",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "InvestigationMessage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Computed"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.investigationMessage/author",
-    "typePath": "microsoft.graph.investigationMessage",
-    "member": "author",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "InvestigationMessage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Computed"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.investigationMessage/content",
-    "typePath": "microsoft.graph.investigationMessage",
-    "member": "content",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "InvestigationMessage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Immutable"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.investigationMessage/createdDateTime",
-    "typePath": "microsoft.graph.investigationMessage",
-    "member": "createdDateTime",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "InvestigationMessage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Computed"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.investigationMessage/kind",
-    "typePath": "microsoft.graph.investigationMessage",
-    "member": "kind",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "InvestigationMessage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Computed"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.investigationMessage/role",
-    "typePath": "microsoft.graph.investigationMessage",
-    "member": "role",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "InvestigationMessage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Computed"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.investigationMessage/sequenceId",
-    "typePath": "microsoft.graph.investigationMessage",
-    "member": "sequenceId",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "InvestigationMessage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Computed"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.investigationMessageAuthor/key",
-    "typePath": "microsoft.graph.investigationMessageAuthor",
-    "member": "key",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "InvestigationMessageAuthor"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Computed"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.investigationMessageAuthor/role",
-    "typePath": "microsoft.graph.investigationMessageAuthor",
-    "member": "role",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "InvestigationMessageAuthor"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Computed"
     ],
     "description": "",
     "longDescription": ""
