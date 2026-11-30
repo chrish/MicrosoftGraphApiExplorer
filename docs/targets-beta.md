@@ -2,8 +2,8 @@
 
 Generated from https://graph.microsoft.com/beta/$metadata
 
-Generated at: 2026-11-23T14:15:34.177Z
-Total annotation targets: 1119
+Generated at: 2026-11-30T15:05:09.649Z
+Total annotation targets: 1122
 
 ## Namespace Target Tree
 
@@ -155,6 +155,7 @@ Total annotation targets: 1119
     - AttributeInfo
     - AudienceRestriction
       - isStateSetByMicrosoft
+    - AuthenticationFeatureTogglePolicy
     - AvailableProviderTypes(Collection(microsoft
       - Graph
         - IdentityProvider))
@@ -598,6 +599,7 @@ Total annotation targets: 1119
         - InformationProtectionLabel), microsoft
           - Graph
             - ContentInfo)
+    - FeatureToggleState
     - Fido2AuthenticationMethodConfiguration
       - isAttestationEnforced
       - keyRestrictions
@@ -1182,6 +1184,8 @@ Total annotation targets: 1119
       - message
       - normalizedRequestInput
       - resourceUri
+    - PolicyRoot
+      - authenticationFeatureTogglePolicy
     - Presence
       - sequenceNumber
     - Print
@@ -1801,6 +1805,7 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.attendanceRecord/registrantId |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.attributeInfo |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.audienceRestriction/isStateSetByMicrosoft |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.authenticationFeatureTogglePolicy |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.availableProviderTypes(Collection(microsoft.graph.identityProvider)) |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.b2cIdentityUserFlow/identityProviders |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.b2xIdentityUserFlow/identityProviders |  |  | Org.OData.Core.V1.Revisions |
@@ -1892,4 +1897,3 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.conditionalAccessRoot/authenticationStrengths |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.configuration/authorizedApps |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.connectionDirection |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.connectionOperation |  |  | Org.OData.Core.V1.Revisions |

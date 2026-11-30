@@ -1733,6 +1733,22 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.authenticationFeatureTogglePolicy",
+    "typePath": "microsoft.graph.authenticationFeatureTogglePolicy",
+    "member": "",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AuthenticationFeatureTogglePolicy"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.availableProviderTypes(Collection(microsoft.graph.identityProvider))",
     "typePath": "microsoft.graph.availableProviderTypes(Collection(microsoft.graph.identityProvider))",
     "member": "",
@@ -6546,6 +6562,22 @@
       "InformationProtectionLabel), microsoft",
       "Graph",
       "ContentInfo)"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.featureToggleState",
+    "typePath": "microsoft.graph.featureToggleState",
+    "member": "",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "FeatureToggleState"
     ],
     "terms": [
       "Org.OData.Core.V1.Revisions"
@@ -13069,6 +13101,22 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.policyRoot/authenticationFeatureTogglePolicy",
+    "typePath": "microsoft.graph.policyRoot",
+    "member": "authenticationFeatureTogglePolicy",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "PolicyRoot"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
     ],
     "description": "",
     "longDescription": ""
