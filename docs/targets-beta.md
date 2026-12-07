@@ -2,7 +2,7 @@
 
 Generated from https://graph.microsoft.com/beta/$metadata
 
-Generated at: 2026-11-30T15:05:09.649Z
+Generated at: 2026-12-07T14:56:27.715Z
 Total annotation targets: 1122
 
 ## Namespace Target Tree
