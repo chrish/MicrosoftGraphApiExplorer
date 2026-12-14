@@ -2,8 +2,8 @@
 
 Generated from https://graph.microsoft.com/v1.0/$metadata
 
-Generated at: 2026-12-07T14:56:27.943Z
-Total annotation targets: 292
+Generated at: 2026-12-14T20:35:43.369Z
+Total annotation targets: 293
 
 ## Namespace Target Tree
 
@@ -104,6 +104,7 @@ Total annotation targets: 292
       - additionalMetadata
       - assignees
       - identifier
+      - packageVersion
       - requestedBy
       - requestedDateTime
     - CopilotPackageRequestMetadata
@@ -484,6 +485,7 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.copilotPackageRequestInfo/additionalMetadata |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.copilotPackageRequestInfo/assignees |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.copilotPackageRequestInfo/identifier |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.copilotPackageRequestInfo/packageVersion |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.copilotPackageRequestInfo/requestedBy |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.copilotPackageRequestInfo/requestedDateTime |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.copilotPackageRequestMetadata/requests |  |  | Org.OData.Core.V1.Computed |
@@ -613,4 +615,3 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.managedDevice/physicalMemoryInBytes |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.managedDevice/remoteAssistanceSessionErrorDetails |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.managedDevice/remoteAssistanceSessionUrl |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.managedDevice/requireUserEnrollmentApproval |  |  | Org.OData.Core.V1.Computed |

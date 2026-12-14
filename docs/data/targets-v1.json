@@ -1132,6 +1132,22 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotPackageRequestInfo/packageVersion",
+    "typePath": "microsoft.graph.copilotPackageRequestInfo",
+    "member": "packageVersion",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotPackageRequestInfo"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.copilotPackageRequestInfo/requestedBy",
     "typePath": "microsoft.graph.copilotPackageRequestInfo",
     "member": "requestedBy",

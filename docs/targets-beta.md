@@ -2,8 +2,8 @@
 
 Generated from https://graph.microsoft.com/beta/$metadata
 
-Generated at: 2026-12-07T14:56:27.715Z
-Total annotation targets: 1122
+Generated at: 2026-12-14T20:35:43.218Z
+Total annotation targets: 1162
 
 ## Namespace Target Tree
 
@@ -25,6 +25,9 @@ Total annotation targets: 1122
       - driftSource
       - resource
     - AccessDriftType
+    - AccessibleTenant
+      - tenantId
+      - tenantName
     - AccessPackageAssignmentPolicy
     - AccessPackageAssignmentRequest
     - AccessPackageCatalog
@@ -207,6 +210,10 @@ Total annotation targets: 1122
       - createdBy
     - CloudAppSecurityProfile
     - CloudAppSecurityState
+    - CloudCertificationAuthorityLeafCertificate
+      - certificateAlgorithm
+      - certificateKeySize
+      - hashingAlgorithm
     - CloudPC
       - connectionSettings
       - frontlineCloudPcAvailability
@@ -299,12 +306,33 @@ Total annotation targets: 1122
       - capabilities
       - createdBy
     - ControlConfiguration
+    - CopilotPackageActivationError
+      - code
+      - message
+    - CopilotPackageActivationPolicyResult
+      - displayName
+      - message
+      - policyId
+      - status
+      - workload
+    - CopilotPackageActivationResult
+      - error
+      - packageId
+      - status
+      - steps
+    - CopilotPackageActivationStep
+      - error
+      - missingPermissions
+      - name
+      - policyResults
+      - status
     - CopilotPackageDetail
       - requestMetadata
     - CopilotPackageRequestInfo
       - additionalMetadata
       - assignees
       - identifier
+      - packageVersion
       - requestedBy
       - requestedDateTime
     - CopilotPackageRequestMetadata
@@ -349,6 +377,10 @@ Total annotation targets: 1122
         - InformationProtection, Edm
           - Binary, Edm
             - Binary)
+    - DelegatedAdminCustomer
+      - viewpoint
+    - DelegatedAdminCustomerViewpoint
+      - unifiedRoles
     - DeleteTiIndicators(Collection(microsoft
       - Graph
         - TiIndicator), Collection(Edm
@@ -393,6 +425,8 @@ Total annotation targets: 1122
       - lastModifiedDateTime
     - DeviceEnrollmentPlatformRestriction
       - isServerEnrollmentBlocked
+    - DeviceESimStatus
+      - lastSyncDateTime
     - DeviceHealth
     - DeviceHealthScript
       - createdDateTime
@@ -564,6 +598,9 @@ Total annotation targets: 1122
       - ResourceTypeName
       - Snapshot
         - servicePlan
+    - ESimProfile
+      - entityId
+      - windowsESimId
     - EvaluateApplication(Collection(microsoft
       - Graph
         - InformationProtectionLabel), microsoft
@@ -586,6 +623,16 @@ Total annotation targets: 1122
               - Graph
                 - DowngradeJustification)
     - External
+    - ExternalConfigurationDrift
+      - statusDetail
+      - tenantDisplayName
+    - ExternalConfigurationMonitor
+      - monitorId
+      - statusDetail
+      - tenantDisplayName
+    - ExternalConfigurationMonitoringResult
+      - statusDetail
+      - tenantDisplayName
     - ExternalConnection
       - state
     - ExternalConnectors
@@ -699,6 +746,8 @@ Total annotation targets: 1122
       - createdBy
       - createdDateTime
       - planId
+    - GovernanceRelationship
+      - expirationDateTime
     - GraphService
       - copilot
       - employeeExperience
@@ -1146,6 +1195,9 @@ Total annotation targets: 1122
     - PhotoAllowedOperations
     - Place
       - lastUpdatedTime
+    - PlaceExecutionResult
+      - operationType
+      - targetId
     - Plan
       - capabilities
       - container
@@ -1274,6 +1326,7 @@ Total annotation targets: 1122
     - RelatedTenant
       - isMicrosoftInfrastructure
     - RelationshipPolicy
+      - relationshipLifetimeInDays
       - version
     - RemoteTenantGroup
     - ReportRoot
@@ -1382,6 +1435,7 @@ Total annotation targets: 1122
         - approximateReturnedRecordCount
         - isRecordCountLimitExceeded
         - recordCountLimit
+      - AutomationRoot
       - BlockFileResponseAction
       - CaseManagement
         - Case
@@ -1587,6 +1641,8 @@ Total annotation targets: 1122
       - capabilities
     - UserCredentialUsageDetails
     - UsernameSignInIdentifier
+    - UserPFXCertificate
+      - keyAlgorithm
     - UserSecurityProfile
     - UserSecurityState
     - ValidateCredentials(Collection(microsoft
@@ -1713,6 +1769,8 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.accessDriftSummary/driftSource |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.accessDriftSummary/resource |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.accessDriftType |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.accessibleTenant/tenantId |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.accessibleTenant/tenantName |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.accessPackageAssignmentPolicy |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.accessPackageAssignmentRequest |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.accessPackageCatalog |  |  | Org.OData.Core.V1.Revisions |
@@ -1836,6 +1894,9 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.checklistItemV4/createdBy |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.cloudAppSecurityProfile |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudAppSecurityState |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.cloudCertificationAuthorityLeafCertificate/certificateAlgorithm |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.cloudCertificationAuthorityLeafCertificate/certificateKeySize |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.cloudCertificationAuthorityLeafCertificate/hashingAlgorithm |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.cloudPC/connectionSettings |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPC/frontlineCloudPcAvailability |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPC/statusDetails |  |  | Org.OData.Core.V1.Revisions |
@@ -1892,8 +1953,3 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.companySubscription/ocpSubscriptionId |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.conditionalAccessApplications/globalSecureAccess |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.conditionalAccessApplications/networkAccess |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.conditionalAccessGlobalSecureAccess |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.conditionalAccessNetworkAccess |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.conditionalAccessRoot/authenticationStrengths |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.configuration/authorizedApps |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.connectionDirection |  |  | Org.OData.Core.V1.Revisions |
