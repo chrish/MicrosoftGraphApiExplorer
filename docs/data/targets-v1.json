@@ -2502,6 +2502,54 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.mailFolder/operations",
+    "typePath": "microsoft.graph.mailFolder",
+    "member": "operations",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "MailFolder"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.mailFolderOperation",
+    "typePath": "microsoft.graph.mailFolderOperation",
+    "member": "",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "MailFolderOperation"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.mailFolderOperationStatus",
+    "typePath": "microsoft.graph.mailFolderOperationStatus",
+    "member": "",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "MailFolderOperationStatus"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.malwareState",
     "typePath": "microsoft.graph.malwareState",
     "member": "",
@@ -3846,6 +3894,38 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.placeExecutionResult/operationType",
+    "typePath": "microsoft.graph.placeExecutionResult",
+    "member": "operationType",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "PlaceExecutionResult"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.placeExecutionResult/targetId",
+    "typePath": "microsoft.graph.placeExecutionResult",
+    "member": "targetId",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "PlaceExecutionResult"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.plannerPlan/owner",
     "typePath": "microsoft.graph.plannerPlan",
     "member": "owner",
@@ -4547,6 +4627,42 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.updateAllMessagesReadState(microsoft.graph.mailFolder, Edm.Boolean, Edm.Boolean)",
+    "typePath": "microsoft.graph.updateAllMessagesReadState(microsoft.graph.mailFolder, Edm.Boolean, Edm.Boolean)",
+    "member": "",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "UpdateAllMessagesReadState(microsoft",
+      "Graph",
+      "MailFolder, Edm",
+      "Boolean, Edm",
+      "Boolean)"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.updateAllMessagesReadStateOperation",
+    "typePath": "microsoft.graph.updateAllMessagesReadStateOperation",
+    "member": "",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "UpdateAllMessagesReadStateOperation"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
     ],
     "description": "",
     "longDescription": ""

@@ -1445,6 +1445,22 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.appManagementCredentialAdditionRestriction/isStateSetByMicrosoft",
+    "typePath": "microsoft.graph.appManagementCredentialAdditionRestriction",
+    "member": "isStateSetByMicrosoft",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "AppManagementCredentialAdditionRestriction"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.approvalItem/allowCancel",
     "typePath": "microsoft.graph.approvalItem",
     "member": "allowCancel",
@@ -2074,6 +2090,22 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.callSettings",
+    "typePath": "microsoft.graph.callSettings",
+    "member": "",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CallSettings"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.cancelPrintJob(microsoft.graph.printJob)",
     "typePath": "microsoft.graph.cancelPrintJob(microsoft.graph.printJob)",
     "member": "",
@@ -2414,29 +2446,13 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.cloudPcDeviceImage/statusDetails",
-    "typePath": "microsoft.graph.cloudPcDeviceImage",
-    "member": "statusDetails",
+    "target": "microsoft.graph.cloudPcDisasterRecoveryReportName/crossRegionDisasterRecoveryReport",
+    "typePath": "microsoft.graph.cloudPcDisasterRecoveryReportName",
+    "member": "crossRegionDisasterRecoveryReport",
     "segments": [
       "Microsoft",
       "Graph",
-      "CloudPcDeviceImage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.cloudPcDeviceImageStatusDetails",
-    "typePath": "microsoft.graph.cloudPcDeviceImageStatusDetails",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "CloudPcDeviceImageStatusDetails"
+      "CloudPcDisasterRecoveryReportName"
     ],
     "terms": [
       "Org.OData.Core.V1.Revisions"
@@ -2469,102 +2485,6 @@
       "Microsoft",
       "Graph",
       "CloudPcExternalPartnerSetting"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.cloudPcGalleryImage/offer",
-    "typePath": "microsoft.graph.cloudPcGalleryImage",
-    "member": "offer",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "CloudPcGalleryImage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.cloudPcGalleryImage/offerDisplayName",
-    "typePath": "microsoft.graph.cloudPcGalleryImage",
-    "member": "offerDisplayName",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "CloudPcGalleryImage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.cloudPcGalleryImage/publisher",
-    "typePath": "microsoft.graph.cloudPcGalleryImage",
-    "member": "publisher",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "CloudPcGalleryImage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.cloudPcGalleryImage/recommendedSku",
-    "typePath": "microsoft.graph.cloudPcGalleryImage",
-    "member": "recommendedSku",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "CloudPcGalleryImage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.cloudPcGalleryImage/sku",
-    "typePath": "microsoft.graph.cloudPcGalleryImage",
-    "member": "sku",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "CloudPcGalleryImage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.cloudPcGalleryImage/skuDisplayName",
-    "typePath": "microsoft.graph.cloudPcGalleryImage",
-    "member": "skuDisplayName",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "CloudPcGalleryImage"
     ],
     "terms": [
       "Org.OData.Core.V1.Revisions"
@@ -2926,22 +2846,6 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.cloudPcSourceDeviceImage/id",
-    "typePath": "microsoft.graph.cloudPcSourceDeviceImage",
-    "member": "id",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "CloudPcSourceDeviceImage"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.cloudPcStatus/updatingSingleSignOn",
     "typePath": "microsoft.graph.cloudPcStatus",
     "member": "updatingSingleSignOn",
@@ -2997,6 +2901,22 @@
       "Microsoft",
       "Graph",
       "CloudPcUserSetting"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.cloudPcUserSettingsPersistenceConfiguration/userSettingsPersistenceStorageSizeCategory",
+    "typePath": "microsoft.graph.cloudPcUserSettingsPersistenceConfiguration",
+    "member": "userSettingsPersistenceStorageSizeCategory",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CloudPcUserSettingsPersistenceConfiguration"
     ],
     "terms": [
       "Org.OData.Core.V1.Revisions"
@@ -3374,6 +3294,70 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotAgentUserUsageReport/nextPageToken",
+    "typePath": "microsoft.graph.copilotAgentUserUsageReport",
+    "member": "nextPageToken",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotAgentUserUsageReport"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotAgentUserUsageReport/users",
+    "typePath": "microsoft.graph.copilotAgentUserUsageReport",
+    "member": "users",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotAgentUserUsageReport"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotPackage/catalogStatus",
+    "typePath": "microsoft.graph.copilotPackage",
+    "member": "catalogStatus",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotPackage"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotPackage/requestState",
+    "typePath": "microsoft.graph.copilotPackage",
+    "member": "requestState",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotPackage"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.copilotPackageActivationError/code",
     "typePath": "microsoft.graph.copilotPackageActivationError",
     "member": "code",
@@ -3694,6 +3678,22 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotPackageRequestInfo/packageRequestType",
+    "typePath": "microsoft.graph.copilotPackageRequestInfo",
+    "member": "packageRequestType",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotPackageRequestInfo"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.copilotPackageRequestInfo/packageVersion",
     "typePath": "microsoft.graph.copilotPackageRequestInfo",
     "member": "packageVersion",
@@ -3864,6 +3864,278 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageAgent/agentId",
+    "typePath": "microsoft.graph.copilotUsageAgent",
+    "member": "agentId",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageAgent"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageAgent/agentName",
+    "typePath": "microsoft.graph.copilotUsageAgent",
+    "member": "agentName",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageAgent"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageAgent/lastActivityText",
+    "typePath": "microsoft.graph.copilotUsageAgent",
+    "member": "lastActivityText",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageAgent"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageAgent/metrics",
+    "typePath": "microsoft.graph.copilotUsageAgent",
+    "member": "metrics",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageAgent"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageAgent/observabilityId",
+    "typePath": "microsoft.graph.copilotUsageAgent",
+    "member": "observabilityId",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageAgent"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageAgent/observabilityIdType",
+    "typePath": "microsoft.graph.copilotUsageAgent",
+    "member": "observabilityIdType",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageAgent"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageAgent/platform",
+    "typePath": "microsoft.graph.copilotUsageAgent",
+    "member": "platform",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageAgent"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageMetric/name",
+    "typePath": "microsoft.graph.copilotUsageMetric",
+    "member": "name",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageMetric"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageMetric/reportingWindowDays",
+    "typePath": "microsoft.graph.copilotUsageMetric",
+    "member": "reportingWindowDays",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageMetric"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageMetric/value",
+    "typePath": "microsoft.graph.copilotUsageMetric",
+    "member": "value",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageMetric"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageReport/reportType",
+    "typePath": "microsoft.graph.copilotUsageReport",
+    "member": "reportType",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageReport"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageUser/displayName",
+    "typePath": "microsoft.graph.copilotUsageUser",
+    "member": "displayName",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageUser"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageUser/lastActivityText",
+    "typePath": "microsoft.graph.copilotUsageUser",
+    "member": "lastActivityText",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageUser"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageUser/metrics",
+    "typePath": "microsoft.graph.copilotUsageUser",
+    "member": "metrics",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageUser"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageUser/userId",
+    "typePath": "microsoft.graph.copilotUsageUser",
+    "member": "userId",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageUser"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUsageUser/userPrincipalName",
+    "typePath": "microsoft.graph.copilotUsageUser",
+    "member": "userPrincipalName",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUsageUser"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.copilotUserAgentUsageReport/agents",
+    "typePath": "microsoft.graph.copilotUserAgentUsageReport",
+    "member": "agents",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "CopilotUserAgentUsageReport"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
     ],
     "description": "",
     "longDescription": ""
@@ -4258,6 +4530,22 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.delegateAllowedActions",
+    "typePath": "microsoft.graph.delegateAllowedActions",
+    "member": "",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "DelegateAllowedActions"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.delegatedAdminCustomer/viewpoint",
     "typePath": "microsoft.graph.delegatedAdminCustomer",
     "member": "viewpoint",
@@ -4284,6 +4572,22 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.delegationSettings",
+    "typePath": "microsoft.graph.delegationSettings",
+    "member": "",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "DelegationSettings"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
     ],
     "description": "",
     "longDescription": ""
@@ -5464,6 +5768,38 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.dynamicAccessRequest/statusDetails",
+    "typePath": "microsoft.graph.dynamicAccessRequest",
+    "member": "statusDetails",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "DynamicAccessRequest"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.dynamicAccessSession/accessIntent",
+    "typePath": "microsoft.graph.dynamicAccessSession",
+    "member": "accessIntent",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "DynamicAccessSession"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
     ],
     "description": "",
     "longDescription": ""
@@ -15584,23 +15920,6 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.allowFileResponseAction",
-    "typePath": "microsoft.graph.security.allowFileResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "AllowFileResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.security.auditLogQuery/approximateReturnedRecordCount",
     "typePath": "microsoft.graph.security.auditLogQuery",
     "member": "approximateReturnedRecordCount",
@@ -15652,34 +15971,381 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.automationRoot",
-    "typePath": "microsoft.graph.security.automationRoot",
-    "member": "",
+    "target": "microsoft.graph.security.automation.playbook/createdBy",
+    "typePath": "microsoft.graph.security.automation.playbook",
+    "member": "createdBy",
     "segments": [
       "Microsoft",
       "Graph",
       "Security",
-      "AutomationRoot"
+      "Automation",
+      "Playbook"
     ],
     "terms": [
-      "Org.OData.Core.V1.Revisions"
+      "Org.OData.Core.V1.Computed"
     ],
     "description": "",
     "longDescription": ""
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.blockFileResponseAction",
-    "typePath": "microsoft.graph.security.blockFileResponseAction",
-    "member": "",
+    "target": "microsoft.graph.security.automation.playbook/createdDateTime",
+    "typePath": "microsoft.graph.security.automation.playbook",
+    "member": "createdDateTime",
     "segments": [
       "Microsoft",
       "Graph",
       "Security",
-      "BlockFileResponseAction"
+      "Automation",
+      "Playbook"
     ],
     "terms": [
-      "Org.OData.Core.V1.Revisions"
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.playbook/input",
+    "typePath": "microsoft.graph.security.automation.playbook",
+    "member": "input",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "Playbook"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.playbook/lastModifiedBy",
+    "typePath": "microsoft.graph.security.automation.playbook",
+    "member": "lastModifiedBy",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "Playbook"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.playbook/lastModifiedDateTime",
+    "typePath": "microsoft.graph.security.automation.playbook",
+    "member": "lastModifiedDateTime",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "Playbook"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.playbookExecution/createdDateTime",
+    "typePath": "microsoft.graph.security.automation.playbookExecution",
+    "member": "createdDateTime",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "PlaybookExecution"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.playbookExecution/error",
+    "typePath": "microsoft.graph.security.automation.playbookExecution",
+    "member": "error",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "PlaybookExecution"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.playbookExecution/lastModifiedDateTime",
+    "typePath": "microsoft.graph.security.automation.playbookExecution",
+    "member": "lastModifiedDateTime",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "PlaybookExecution"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.playbookExecution/result",
+    "typePath": "microsoft.graph.security.automation.playbookExecution",
+    "member": "result",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "PlaybookExecution"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.playbookExecution/status",
+    "typePath": "microsoft.graph.security.automation.playbookExecution",
+    "member": "status",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "PlaybookExecution"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.playbookExecution/target",
+    "typePath": "microsoft.graph.security.automation.playbookExecution",
+    "member": "target",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "PlaybookExecution"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.playbookExecutionError/code",
+    "typePath": "microsoft.graph.security.automation.playbookExecutionError",
+    "member": "code",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "PlaybookExecutionError"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.playbookExecutionError/message",
+    "typePath": "microsoft.graph.security.automation.playbookExecutionError",
+    "member": "message",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "PlaybookExecutionError"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.playbookExecutionResult/executionId",
+    "typePath": "microsoft.graph.security.automation.playbookExecutionResult",
+    "member": "executionId",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "PlaybookExecutionResult"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.playbookExecutionResult/playbookName",
+    "typePath": "microsoft.graph.security.automation.playbookExecutionResult",
+    "member": "playbookName",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "PlaybookExecutionResult"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.rule/createdBy",
+    "typePath": "microsoft.graph.security.automation.rule",
+    "member": "createdBy",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "Rule"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed",
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.rule/createdDateTime",
+    "typePath": "microsoft.graph.security.automation.rule",
+    "member": "createdDateTime",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "Rule"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed",
+      "Org.OData.Core.V1.Immutable"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.rule/eTag",
+    "typePath": "microsoft.graph.security.automation.rule",
+    "member": "eTag",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "Rule"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.rule/lastModifiedBy",
+    "typePath": "microsoft.graph.security.automation.rule",
+    "member": "lastModifiedBy",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "Rule"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.rule/lastModifiedDateTime",
+    "typePath": "microsoft.graph.security.automation.rule",
+    "member": "lastModifiedDateTime",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "Rule"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.security.automation.rule/tenantId",
+    "typePath": "microsoft.graph.security.automation.rule",
+    "member": "tenantId",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "Security",
+      "Automation",
+      "Rule"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Computed",
+      "Org.OData.Core.V1.Immutable"
     ],
     "description": "",
     "longDescription": ""
@@ -15795,23 +16461,6 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.collectInvestigationPackageResponseAction",
-    "typePath": "microsoft.graph.security.collectInvestigationPackageResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "CollectInvestigationPackageResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.security.connectorValidateResult",
     "typePath": "microsoft.graph.security.connectorValidateResult",
     "member": "",
@@ -15914,23 +16563,6 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.disableUserResponseAction",
-    "typePath": "microsoft.graph.security.disableUserResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "DisableUserResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.security.ediscoveryExportOperation/azureBlobContainer",
     "typePath": "microsoft.graph.security.ediscoveryExportOperation",
     "member": "azureBlobContainer",
@@ -15999,23 +16631,6 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.forceUserPasswordResetResponseAction",
-    "typePath": "microsoft.graph.security.forceUserPasswordResetResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "ForceUserPasswordResetResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.security.getDownloadUrl(microsoft.graph.security.ediscoveryExportOperation)",
     "typePath": "microsoft.graph.security.getDownloadUrl(microsoft.graph.security.ediscoveryExportOperation)",
     "member": "",
@@ -16027,23 +16642,6 @@
       "Graph",
       "Security",
       "EdiscoveryExportOperation)"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.hardDeleteResponseAction",
-    "typePath": "microsoft.graph.security.hardDeleteResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "HardDeleteResponseAction"
     ],
     "terms": [
       "Org.OData.Core.V1.Revisions"
@@ -16291,108 +16889,6 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.initiateInvestigationResponseAction",
-    "typePath": "microsoft.graph.security.initiateInvestigationResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "InitiateInvestigationResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.isolateDeviceResponseAction",
-    "typePath": "microsoft.graph.security.isolateDeviceResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "IsolateDeviceResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.markUserAsCompromisedResponseAction",
-    "typePath": "microsoft.graph.security.markUserAsCompromisedResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "MarkUserAsCompromisedResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.moveToDeletedItemsResponseAction",
-    "typePath": "microsoft.graph.security.moveToDeletedItemsResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "MoveToDeletedItemsResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.moveToInboxResponseAction",
-    "typePath": "microsoft.graph.security.moveToInboxResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "MoveToInboxResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.moveToJunkResponseAction",
-    "typePath": "microsoft.graph.security.moveToJunkResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "MoveToJunkResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.security.organizationalScope/scopeNames",
     "typePath": "microsoft.graph.security.organizationalScope",
     "member": "scopeNames",
@@ -16444,40 +16940,6 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.responseAction",
-    "typePath": "microsoft.graph.security.responseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "ResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.restrictAppExecutionResponseAction",
-    "typePath": "microsoft.graph.security.restrictAppExecutionResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "RestrictAppExecutionResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.security.ruleSchedule/nextRunDateTime",
     "typePath": "microsoft.graph.security.ruleSchedule",
     "member": "nextRunDateTime",
@@ -16512,23 +16974,6 @@
   },
   {
     "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.runAntivirusScanResponseAction",
-    "typePath": "microsoft.graph.security.runAntivirusScanResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "RunAntivirusScanResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
     "target": "microsoft.graph.security.runDetails",
     "typePath": "microsoft.graph.security.runDetails",
     "member": "",
@@ -16537,40 +16982,6 @@
       "Graph",
       "Security",
       "RunDetails"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.softDeleteResponseAction",
-    "typePath": "microsoft.graph.security.softDeleteResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "SoftDeleteResponseAction"
-    ],
-    "terms": [
-      "Org.OData.Core.V1.Revisions"
-    ],
-    "description": "",
-    "longDescription": ""
-  },
-  {
-    "namespace": "microsoft.graph.identityGovernance",
-    "target": "microsoft.graph.security.stopAndQuarantineFileResponseAction",
-    "typePath": "microsoft.graph.security.stopAndQuarantineFileResponseAction",
-    "member": "",
-    "segments": [
-      "Microsoft",
-      "Graph",
-      "Security",
-      "StopAndQuarantineFileResponseAction"
     ],
     "terms": [
       "Org.OData.Core.V1.Revisions"
@@ -17923,6 +18334,22 @@
     ],
     "terms": [
       "Org.OData.Core.V1.Computed"
+    ],
+    "description": "",
+    "longDescription": ""
+  },
+  {
+    "namespace": "microsoft.graph.identityGovernance",
+    "target": "microsoft.graph.userCloudCommunication/callSettings",
+    "typePath": "microsoft.graph.userCloudCommunication",
+    "member": "callSettings",
+    "segments": [
+      "Microsoft",
+      "Graph",
+      "UserCloudCommunication"
+    ],
+    "terms": [
+      "Org.OData.Core.V1.Revisions"
     ],
     "description": "",
     "longDescription": ""

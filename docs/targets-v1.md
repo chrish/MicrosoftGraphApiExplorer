@@ -2,8 +2,8 @@
 
 Generated from https://graph.microsoft.com/v1.0/$metadata
 
-Generated at: 2026-12-14T20:35:43.369Z
-Total annotation targets: 293
+Generated at: 2026-12-21T11:38:43.678Z
+Total annotation targets: 300
 
 ## Namespace Target Tree
 
@@ -221,6 +221,10 @@ Total annotation targets: 293
       - email
     - MailboxRestoreArtifact
       - restoredFolderName
+    - MailFolder
+      - operations
+    - MailFolderOperation
+    - MailFolderOperationStatus
     - MalwareState
     - ManagedApp
       - appAvailability
@@ -319,6 +323,9 @@ Total annotation targets: 293
       - grantedToIdentities
     - Place
       - lastUpdatedTime
+    - PlaceExecutionResult
+      - operationType
+      - targetId
     - PlannerPlan
       - owner
     - Presence
@@ -394,6 +401,12 @@ Total annotation targets: 293
     - Trending
       - resourceReference
       - resourceVisualization
+    - UpdateAllMessagesReadState(microsoft
+      - Graph
+        - MailFolder, Edm
+          - Boolean, Edm
+            - Boolean)
+    - UpdateAllMessagesReadStateOperation
     - UriClickSecurityState
     - UsedInsight
       - resourceReference
@@ -570,6 +583,9 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.mailboxProtectionUnit/displayName |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.mailboxProtectionUnit/email |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.mailboxRestoreArtifact/restoredFolderName |  |  | Org.OData.Core.V1.Computed |
+| microsoft.graph.mailFolder/operations |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.mailFolderOperation |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.mailFolderOperationStatus |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.malwareState |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.managedApp/appAvailability |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.managedDevice/activationLockBypassCode |  |  | Org.OData.Core.V1.Computed |
@@ -612,6 +628,3 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.managedDevice/osVersion |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.managedDevice/partnerReportedThreatState |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.managedDevice/phoneNumber |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.managedDevice/physicalMemoryInBytes |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.managedDevice/remoteAssistanceSessionErrorDetails |  |  | Org.OData.Core.V1.Computed |
-| microsoft.graph.managedDevice/remoteAssistanceSessionUrl |  |  | Org.OData.Core.V1.Computed |

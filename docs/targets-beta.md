@@ -2,8 +2,8 @@
 
 Generated from https://graph.microsoft.com/beta/$metadata
 
-Generated at: 2026-12-14T20:35:43.218Z
-Total annotation targets: 1162
+Generated at: 2026-12-21T11:38:43.247Z
+Total annotation targets: 1187
 
 ## Namespace Target Tree
 
@@ -131,6 +131,8 @@ Total annotation targets: 1162
       - createdByAppId
       - isSingleInstance
     - ApplicationPermissionsRequired
+    - AppManagementCredentialAdditionRestriction
+      - isStateSetByMicrosoft
     - ApprovalItem
       - allowCancel
       - completedDateTime
@@ -190,6 +192,7 @@ Total annotation targets: 1162
         - participants
       - ParticipantEndpoint
         - identity
+    - CallSettings
     - CancelPrintJob(microsoft
       - Graph
         - PrintJob)
@@ -223,19 +226,11 @@ Total annotation targets: 1162
       - updatedDateTime
     - CloudPcCrossRegionDisasterRecoverySetting
       - crossRegionDisasterRecoveryEnabled
-    - CloudPcDeviceImage
-      - statusDetails
-    - CloudPcDeviceImageStatusDetails
+    - CloudPcDisasterRecoveryReportName
+      - crossRegionDisasterRecoveryReport
     - CloudPcDomainJoinConfiguration
       - type
     - CloudPcExternalPartnerSetting
-    - CloudPcGalleryImage
-      - offer
-      - offerDisplayName
-      - publisher
-      - recommendedSku
-      - sku
-      - skuDisplayName
     - CloudPcLaunchInfo
     - CloudPcManagedLicenseExtendAccess
       - operationStatus
@@ -269,14 +264,14 @@ Total annotation targets: 1162
       - remoteConnectionQualityReports
     - CloudPcRestorePointSetting
       - frequencyInHours
-    - CloudPcSourceDeviceImage
-      - id
     - CloudPcStatus
       - updatingSingleSignOn
     - CloudPcStatusDetails
     - CloudPcUserSetting
       - notificationSetting
       - selfServiceEnabled
+    - CloudPcUserSettingsPersistenceConfiguration
+      - userSettingsPersistenceStorageSizeCategory
     - CloudPcWindowsSettings
     - ComanagedDevicesSummary
       - compliancePolicyCount
@@ -306,6 +301,12 @@ Total annotation targets: 1162
       - capabilities
       - createdBy
     - ControlConfiguration
+    - CopilotAgentUserUsageReport
+      - nextPageToken
+      - users
+    - CopilotPackage
+      - catalogStatus
+      - requestState
     - CopilotPackageActivationError
       - code
       - message
@@ -332,6 +333,7 @@ Total annotation targets: 1162
       - additionalMetadata
       - assignees
       - identifier
+      - packageRequestType
       - packageVersion
       - requestedBy
       - requestedDateTime
@@ -345,6 +347,28 @@ Total annotation targets: 1162
     - CopilotSearchResourceMetadataDictionary
     - CopilotSearchResourceType
     - CopilotSearchResponse
+    - CopilotUsageAgent
+      - agentId
+      - agentName
+      - lastActivityText
+      - metrics
+      - observabilityId
+      - observabilityIdType
+      - platform
+    - CopilotUsageMetric
+      - name
+      - reportingWindowDays
+      - value
+    - CopilotUsageReport
+      - reportType
+    - CopilotUsageUser
+      - displayName
+      - lastActivityText
+      - metrics
+      - userId
+      - userPrincipalName
+    - CopilotUserAgentUsageReport
+      - agents
     - CorrelatedIdentity
     - CorrelatedObjectLinkMapping
     - CorrelatedObjectLinkSource
@@ -377,10 +401,12 @@ Total annotation targets: 1162
         - InformationProtection, Edm
           - Binary, Edm
             - Binary)
+    - DelegateAllowedActions
     - DelegatedAdminCustomer
       - viewpoint
     - DelegatedAdminCustomerViewpoint
       - unifiedRoles
+    - DelegationSettings
     - DeleteTiIndicators(Collection(microsoft
       - Graph
         - TiIndicator), Collection(Edm
@@ -491,6 +517,10 @@ Total annotation targets: 1162
     - DriveRestoreArtifact
       - restoredSiteName
       - restoredSiteWebUrl
+    - DynamicAccessRequest
+      - statusDetails
+    - DynamicAccessSession
+      - accessIntent
     - Ediscovery
       - Ediscoveryroot
       - ExportOptions
@@ -1430,13 +1460,37 @@ Total annotation targets: 1162
         - category
         - impactedAssets
         - mitreTechniques
-      - AllowFileResponseAction
       - AuditLogQuery
         - approximateReturnedRecordCount
         - isRecordCountLimitExceeded
         - recordCountLimit
-      - AutomationRoot
-      - BlockFileResponseAction
+      - Automation
+        - Playbook
+          - createdBy
+          - createdDateTime
+          - input
+          - lastModifiedBy
+          - lastModifiedDateTime
+        - PlaybookExecution
+          - createdDateTime
+          - error
+          - lastModifiedDateTime
+          - result
+          - status
+          - target
+        - PlaybookExecutionError
+          - code
+          - message
+        - PlaybookExecutionResult
+          - executionId
+          - playbookName
+        - Rule
+          - createdBy
+          - createdDateTime
+          - eTag
+          - lastModifiedBy
+          - lastModifiedDateTime
+          - tenantId
       - CaseManagement
         - Case
           - slaPolicies
@@ -1447,7 +1501,6 @@ Total annotation targets: 1162
           - status
         - SlaPolicyTimer
           - policyTimerId
-      - CollectInvestigationPackageResponseAction
       - ConnectorValidateResult
       - DetectionAction
         - responseActions
@@ -1456,19 +1509,16 @@ Total annotation targets: 1162
         - isEnabled
         - lastRunDetails
       - DetonationBehaviourDetails
-      - DisableUserResponseAction
       - EdiscoveryExportOperation
         - azureBlobContainer
         - azureBlobToken
         - outputFolderId
       - ExportOptions
         - fileInfo
-      - ForceUserPasswordResetResponseAction
       - GetDownloadUrl(microsoft
         - Graph
           - Security
             - EdiscoveryExportOperation)
-      - HardDeleteResponseAction
       - HuntingSavedFunction
         - createdBy
         - functionType
@@ -1486,26 +1536,15 @@ Total annotation targets: 1162
       - ImpactedDeviceAsset
       - ImpactedMailboxAsset
       - ImpactedUserAsset
-      - InitiateInvestigationResponseAction
-      - IsolateDeviceResponseAction
-      - MarkUserAsCompromisedResponseAction
-      - MoveToDeletedItemsResponseAction
-      - MoveToInboxResponseAction
-      - MoveToJunkResponseAction
       - OrganizationalScope
         - scopeNames
         - scopeType
       - QueryCondition
         - lastModifiedDateTime
-      - ResponseAction
-      - RestrictAppExecutionResponseAction
       - RuleSchedule
         - nextRunDateTime
         - period
-      - RunAntivirusScanResponseAction
       - RunDetails
-      - SoftDeleteResponseAction
-      - StopAndQuarantineFileResponseAction
       - Workbook
         - createdAtDateTime
         - createdByUpn
@@ -1639,6 +1678,8 @@ Total annotation targets: 1162
     - UserAccountSecurityType
     - UserAssignment
       - capabilities
+    - UserCloudCommunication
+      - callSettings
     - UserCredentialUsageDetails
     - UsernameSignInIdentifier
     - UserPFXCertificate
@@ -1843,6 +1884,7 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.application/createdByAppId |  |  | Org.OData.Core.V1.Immutable |
 | microsoft.graph.application/isSingleInstance |  |  | Org.OData.Core.V1.Immutable |
 | microsoft.graph.applicationPermissionsRequired |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.appManagementCredentialAdditionRestriction/isStateSetByMicrosoft |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.approvalItem/allowCancel |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.approvalItem/completedDateTime |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.approvalItem/createdDateTime |  |  | Org.OData.Core.V1.Computed |
@@ -1882,6 +1924,7 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.callRecords.callRecord/organizer |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.callRecords.callRecord/participants |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.callRecords.participantEndpoint/identity |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.callSettings |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cancelPrintJob(microsoft.graph.printJob) |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cancelSecurityAction(microsoft.graph.securityAction) |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.categoryDefinition/capabilities |  |  | Org.OData.Core.V1.Computed |
@@ -1903,16 +1946,9 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.cloudPcConnectionSettings |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcConnectivityResult/updatedDateTime |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcCrossRegionDisasterRecoverySetting/crossRegionDisasterRecoveryEnabled |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.cloudPcDeviceImage/statusDetails |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.cloudPcDeviceImageStatusDetails |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.cloudPcDisasterRecoveryReportName/crossRegionDisasterRecoveryReport |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcDomainJoinConfiguration/type |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcExternalPartnerSetting |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.cloudPcGalleryImage/offer |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.cloudPcGalleryImage/offerDisplayName |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.cloudPcGalleryImage/publisher |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.cloudPcGalleryImage/recommendedSku |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.cloudPcGalleryImage/sku |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.cloudPcGalleryImage/skuDisplayName |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcLaunchInfo |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcManagedLicenseExtendAccess/operationStatus |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.cloudPcManagedLicenseExtendAccess/results |  |  | Org.OData.Core.V1.Computed |
@@ -1935,11 +1971,11 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.cloudPcReportName/cloudPcUsageCategoryReports |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcReportName/remoteConnectionQualityReports |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcRestorePointSetting/frequencyInHours |  |  | Org.OData.Core.V1.Revisions |
-| microsoft.graph.cloudPcSourceDeviceImage/id |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcStatus/updatingSingleSignOn |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcStatusDetails |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcUserSetting/notificationSetting |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcUserSetting/selfServiceEnabled |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.cloudPcUserSettingsPersistenceConfiguration/userSettingsPersistenceStorageSizeCategory |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.cloudPcWindowsSettings |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.comanagedDevicesSummary/compliancePolicyCount |  |  | Org.OData.Core.V1.Computed |
 | microsoft.graph.comanagedDevicesSummary/configurationSettingsCount |  |  | Org.OData.Core.V1.Computed |
@@ -1953,3 +1989,8 @@ The complete searchable catalog is available in the website table and JSON datas
 | microsoft.graph.companySubscription/ocpSubscriptionId |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.conditionalAccessApplications/globalSecureAccess |  |  | Org.OData.Core.V1.Revisions |
 | microsoft.graph.conditionalAccessApplications/networkAccess |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.conditionalAccessGlobalSecureAccess |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.conditionalAccessNetworkAccess |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.conditionalAccessRoot/authenticationStrengths |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.configuration/authorizedApps |  |  | Org.OData.Core.V1.Revisions |
+| microsoft.graph.connectionDirection |  |  | Org.OData.Core.V1.Revisions |
